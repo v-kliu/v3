@@ -25,6 +25,14 @@ export const REPO_URL = 'https://github.com/v-kliu/v3'
 export const CHANGELOG: ChangelogFeature[] = [
   // ── Open ──────────────────────────────────────────────────────────────────
   {
+    title: 'Health habit guides',
+    date: '2026-11-30',
+    summary:
+      'Skincare and vitamins habits in Grit show an expandable step guide computed for the current day. Skincare shows the full AM and PM routine from Dec 1 with adapalene on Mon/Wed/Fri. Vitamins shows D3+K2, Triple Omega, magnesium glycinate, and zinc picolinate (MWF). Linked habits show a cross-tab link to the matching 向上 track, and 向上 tracks link back to Grit.',
+    status: 'open',
+    prs: [{ number: 28, title: 'fix: skincare full routine from Dec 1, vitamins details, 向上 cross-links' }],
+  },
+  {
     title: 'Docs maintenance job',
     date: '2026-11-24',
     summary:
