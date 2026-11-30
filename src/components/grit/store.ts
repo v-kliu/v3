@@ -17,12 +17,6 @@ export type Habit = {
 export type StepItem = { text: string; detail?: string }
 export type StepSection = { label: string; steps: StepItem[] }
 
-function weekNumber(startDate: string, today: string): number {
-  if (today < startDate) return 0
-  const diffDays = Math.floor((parseDay(today).getTime() - parseDay(startDate).getTime()) / 86_400_000)
-  return Math.floor(diffDays / 7) + 1
-}
-
 function dow(day: string): number { return parseDay(day).getDay() }
 
 function skincareSteps(startDate: string, today: string): StepSection[] {
