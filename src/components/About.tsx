@@ -28,10 +28,7 @@ export default function About() {
           marginBottom: 0,
         }}
       >
-        I was born and raised in Reno, NV, where I became fascinated with tech through the flashy
-        slot machines my parents programmed for work. I moved to
-        Seattle to study Computer Science and Business at the University of Washington, and
-        post-grad I'm a full-time Software Development Engineer at Amazon.
+        i grew up in Reno, Nevada, where my parents programmed slot machines for a living — that's literally how i got into computers. got rejected by UW, appealed, and graduated in 2.5 years anyway. i have a photo of my family standing outside the Amazon Spheres years before i ever worked there, and getting to walk them through it myself was pretty cool. always happy to make a new friend :)
       </p>
     </section>
   )
