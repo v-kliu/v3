@@ -25,6 +25,14 @@ export const REPO_URL = 'https://github.com/v-kliu/v3'
 export const CHANGELOG: ChangelogFeature[] = [
   // ── Open ──────────────────────────────────────────────────────────────────
   {
+    title: 'Copy rewrite — casual style',
+    date: '2026-12-01',
+    summary:
+      'Rewrote all copy on vkliu.com in a casual, understated voice. About, Hero subtitle, all Experience/Education/Project descriptions. Fixed UW minor to Entrepreneurship, corrected Amazon end date to Nov 2026, dropped "Contracted" from Harper title, removed false "Endorsed by the UW" claim from Soarin. Added DubHacks Director, Theta Tau PD Chair, and HCP Project Lead entries to Experience.',
+    status: 'open',
+    prs: [{ number: 29, title: 'copy: casual rewrite across About, Experience, Education, Projects' }],
+  },
+  {
     title: 'Health habit guides',
     date: '2026-11-30',
     summary:
