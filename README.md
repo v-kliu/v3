@@ -7,4 +7,3 @@ npm install
 npm run dev    # local dev server
 npm test       # unit tests
 ```
-
