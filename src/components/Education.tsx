@@ -21,16 +21,16 @@ const entries: EducationEntry[] = [
     degree: 'Summer Institute, Computer Science',
     period: 'Jul 2026 - Jul 2026',
     location: 'Beijing, CN',
-    description: 'Awarded a full-ride scholarship to attend a summer program at PKU\'s School of Computer Science, covering pioneering topics taught by PKU faculty alongside tours to leading Chinese tech companies Huawei and Xiaomi.',
+    description: 'full-ride scholarship for a summer CS program at PKU. toured Huawei and Xiaomi while there.',
     logo: '/images/pku_logo.jpg',
   },
   {
     id: 'uw',
     institution: 'University of Washington',
-    degree: 'B.S. Computer Science, Minor in Business Administration',
+    degree: 'B.S. Computer Science, Minor in Entrepreneurship',
     period: 'Sep 2023 - Mar 2026',
     location: 'Seattle, WA',
-    description: 'Graduated in 2.5 years at 20 years old. Held leadership positions in DubHacks and Theta Tau, was a TA, and was active in the startup community.',
+    description: 'finished in 2.5 years, TA\'d an entrepreneurship class at the Foster School.',
     logo: '/images/uw_logo.png',
   },
   {
@@ -39,7 +39,7 @@ const entries: EducationEntry[] = [
     degree: 'Study Abroad',
     period: 'Aug 2025 - Dec 2025',
     location: 'Singapore, SG',
-    description: 'Completed a university exchange at NUS to explore Asia\'s entrepreneurial ecosystem and gain a global perspective while taking computing curriculum.',
+    description: 'semester abroad in Singapore. first exchange student elected to my dorm\'s student committee, and took a class on traditional Chinese medicine.',
     logo: '/images/nus_logo.jpg',
   },
 ]
