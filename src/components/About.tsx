@@ -1,7 +1,7 @@
 const PARAGRAPHS = [
   "i grew up in a small city in nevada, where my parents programmed slot machines for work. that's how i first got into computers.",
-  'uw rejected me, so i appealed and got in. i finished in 2.5 years, including a semester abroad, and spent most of that time meeting people and building in the startup world.',
-  "now i'm a software engineer on google's security team. always happy to make a new friend :)",
+  'uw was my dream school, i finished in 2.5 years, including a semester abroad, and spent most of that time meeting people and building in the startup world.',
+  "now i'm a software engineer on google's security team. feel free to reach out, always happy to make a new friend!! :)",
 ]
 
 export default function About() {

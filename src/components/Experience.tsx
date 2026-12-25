@@ -21,7 +21,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Software Engineer',
     organization: 'Google',
     location: 'San Francisco Bay Area',
-    description: "working on google's security team.",
+    description: "automate scanning alphabet for security vulnerabilities.",
     logo: '/images/google.png',
   },
   {
@@ -30,7 +30,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Software Development Engineer',
     organization: 'Amazon',
     location: 'Seattle, WA',
-    description: 'worked on aws identity and access management (iam).',
+    description: 'worked on aws identity and access management.',
     logo: '/images/AWS.jpg',
   },
   {
