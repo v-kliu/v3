@@ -21,7 +21,7 @@ const entries: EducationEntry[] = [
     degree: 'B.S. Computer Science, Minor in Business Administration',
     period: 'Sep 2023 - Mar 2026',
     location: 'Seattle, WA',
-    description: 'Graduated in 2.5 years at 20 years old. Held leadership positions in DubHacks and Theta Tau, was a TA, and was active in the startup community.',
+    description: 'finished in 2.5 years, at 20 years old. helped lead dubhacks and theta tau, was a ta, and spent a lot of time around startups.',
     logo: '/images/uw_logo.png',
   },
 ]
@@ -56,7 +56,7 @@ export default function Education() {
           lineHeight: 1.2,
         }}
       >
-        Education
+        education
       </h2>
 
       <div>

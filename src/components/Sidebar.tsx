@@ -7,10 +7,10 @@ interface SidebarProps {
 }
 
 const navItems = [
-  { id: 'about', label: 'About' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'education', label: 'Education' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'about', label: 'about' },
+  { id: 'experience', label: 'experience' },
+  { id: 'education', label: 'education' },
+  { id: 'contact', label: 'contact' },
 ]
 
 export default function Sidebar({ activeSection, onNavClick }: SidebarProps) {
@@ -132,7 +132,7 @@ export default function Sidebar({ activeSection, onNavClick }: SidebarProps) {
           onMouseLeave={(e) => { e.currentTarget.style.opacity = '0.8' }}
         >
           <Download size={11} />
-          Resume
+          resume
         </a>
 
         <div style={{ display: 'flex', gap: '0.4rem', alignItems: 'center', justifyContent: 'center' }}>

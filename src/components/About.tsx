@@ -1,3 +1,9 @@
+const PARAGRAPHS = [
+  "i grew up in a small city in nevada, where my parents programmed slot machines for work. that's how i first got into computers.",
+  'uw rejected me, so i appealed and got in. i finished in 2.5 years, including a semester abroad, and spent most of that time meeting people and building in the startup world.',
+  "now i'm a software engineer on google's security team. always happy to make a new friend :)",
+]
+
 export default function About() {
   return (
     <section
@@ -15,24 +21,24 @@ export default function About() {
           lineHeight: 1.2,
         }}
       >
-        About
+        about
       </h2>
 
-      <p
-        style={{
-          fontSize: '1rem',
-          lineHeight: 1.7,
-          color: 'var(--text-muted)',
-          maxWidth: '560px',
-          marginTop: 0,
-          marginBottom: 0,
-        }}
-      >
-        I was born and raised in Reno, NV, where I became fascinated with tech through the flashy
-        slot machines my parents programmed for work. I moved to
-        Seattle to study Computer Science and Business at the University of Washington, and
-        now I'm a full-time Software Engineer at Google.
-      </p>
+      {PARAGRAPHS.map((text, i) => (
+        <p
+          key={text}
+          style={{
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            color: 'var(--text-muted)',
+            maxWidth: '560px',
+            marginTop: 0,
+            marginBottom: i < PARAGRAPHS.length - 1 ? '0.9rem' : 0,
+          }}
+        >
+          {text}
+        </p>
+      ))}
     </section>
   )
 }
