@@ -28,7 +28,7 @@ export const CHANGELOG: ChangelogFeature[] = [
     title: 'Homepage copy: now at Google',
     date: '2026-12-24',
     summary:
-      'Homepage headline and About paragraph now say software engineer at Google in the present tense. Experience adds the Google job from Dec 2026 and ends the Amazon job in Nov 2026.',
+      'Homepage headline and About paragraph now say software engineer at Google in the present tense. Experience adds the Google job from Dec 2026 and ends the Amazon job in Nov 2026. Location is now the Bay Area, Education lists only UW, and the Projects section is removed.',
     status: 'open',
     prs: [{ number: 31, title: 'copy: update homepage to software engineer at Google' }],
   },

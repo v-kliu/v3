@@ -35,7 +35,7 @@ export default function Hero() {
             swe @ google. cs + business alum @ uw
           </p>
           <p style={{ fontSize: '0.92rem', color: 'var(--text-faint)', lineHeight: 1.5, marginTop: 0, marginBottom: 0 }}>
-            born in nevada. based in seattle/sf.
+            born in nevada. based in the bay area.
           </p>
         </div>
 

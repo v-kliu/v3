@@ -20,7 +20,7 @@ const jobEntries: ExperienceEntry[] = [
     period: 'Dec 2026 - Present',
     role: 'Software Engineer',
     organization: 'Google',
-    location: 'Greater San Francisco Bay Area',
+    location: 'San Francisco Bay Area',
     description: 'Full-time SWE within Google Security.',
     logo: '/images/google.png',
   },

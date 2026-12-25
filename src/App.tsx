@@ -6,12 +6,11 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Experience from './components/Experience'
 import Education from './components/Education'
-import Projects from './components/Projects'
 import Contact from './components/Contact'
 import StatsForNerds from './components/StatsForNerds'
 import SnakeGame from './components/SnakeGame'
 
-const SECTIONS = ['about', 'experience', 'education', 'projects', 'contact'] as const
+const SECTIONS = ['about', 'experience', 'education', 'contact'] as const
 type SectionId = (typeof SECTIONS)[number]
 
 export default function App() {
@@ -61,7 +60,6 @@ export default function App() {
           <About />
           <Experience />
           <Education />
-          <Projects />
           <Contact />
           <StatsForNerds />
 
