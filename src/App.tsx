@@ -50,18 +50,17 @@ export default function App() {
       const next = pickActiveSection(positions, atPageBottom)
       if (next) setActiveSection(next)
     }
-    // Scrolling by hand takes over from a sidebar click.
+    // Scrolling by hand (wheel, touch, keyboard, scrollbar) takes over from a sidebar click.
+    const manualEvents = ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const
     const onManualScroll = () => { navScrolling.current = false }
 
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('wheel', onManualScroll, { passive: true })
-    window.addEventListener('touchmove', onManualScroll, { passive: true })
+    manualEvents.forEach((name) => window.addEventListener(name, onManualScroll, { passive: true }))
     return () => {
       clearTimeout(settleTimer.current)
       window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('wheel', onManualScroll)
-      window.removeEventListener('touchmove', onManualScroll)
+      manualEvents.forEach((name) => window.removeEventListener(name, onManualScroll))
     }
   }, [])
 
