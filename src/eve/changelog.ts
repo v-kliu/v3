@@ -36,9 +36,12 @@ export const CHANGELOG: ChangelogFeature[] = [
     title: 'Docs maintenance job',
     date: '2026-11-24',
     summary:
-      'Scheduled GitHub Actions job that normalizes README.md formatting on a randomized cadence. Vercel skips README-only commits, and failures ping Telegram.',
+      'Scheduled GitHub Actions job that normalizes README.md formatting on a randomized cadence. Vercel skips README-only commits, builds normally when the last deployed commit is missing from its shallow clone, and failures ping Telegram.',
     status: 'open',
-    prs: [{ number: 22, title: 'ci: scheduled docs maintenance' }],
+    prs: [
+      { number: 22, title: 'ci: scheduled docs maintenance' },
+      { number: 30, title: 'fix: build instead of failing when the last deployed commit is out of range' },
+    ],
   },
   {
     title: 'CI rename: Unit Tests + Build Check',
