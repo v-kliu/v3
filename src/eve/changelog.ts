@@ -25,6 +25,14 @@ export const REPO_URL = 'https://github.com/v-kliu/v3'
 export const CHANGELOG: ChangelogFeature[] = [
   // ── Open ──────────────────────────────────────────────────────────────────
   {
+    title: 'Homepage copy: now at Google',
+    date: '2026-12-24',
+    summary:
+      'Homepage headline and About paragraph now say software engineer at Google in the present tense. Experience adds the Google job from Dec 2026 and ends the Amazon job in Nov 2026.',
+    status: 'open',
+    prs: [{ number: 31, title: 'copy: update homepage to software engineer at Google' }],
+  },
+  {
     title: 'Health habit guides',
     date: '2026-11-30',
     summary:

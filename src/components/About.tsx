@@ -31,7 +31,7 @@ export default function About() {
         I was born and raised in Reno, NV, where I became fascinated with tech through the flashy
         slot machines my parents programmed for work. I moved to
         Seattle to study Computer Science and Business at the University of Washington, and
-        post-grad I'm a full-time Software Development Engineer at Amazon.
+        now I'm a full-time Software Engineer at Google.
       </p>
     </section>
   )

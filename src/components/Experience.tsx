@@ -16,12 +16,21 @@ interface ExperienceEntry {
 
 const jobEntries: ExperienceEntry[] = [
   {
+    id: 'google',
+    period: 'Dec 2026 - Present',
+    role: 'Software Engineer',
+    organization: 'Google',
+    location: 'Greater San Francisco Bay Area',
+    description: 'Full-time SWE within Google Security.',
+    logo: '/images/google.png',
+  },
+  {
     id: 'aws-fulltime',
-    period: 'Jul 2026 - Present',
+    period: 'Jul 2026 - Nov 2026',
     role: 'Software Development Engineer',
     organization: 'Amazon',
     location: 'Seattle, WA',
-    description: 'Full-time SDE working within AWS Identity & Access Management.',
+    description: 'Full-time SDE within AWS Identity & Access Management.',
     logo: '/images/AWS.jpg',
   },
   {
