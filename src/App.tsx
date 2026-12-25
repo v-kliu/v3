@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import Sidebar from './components/Sidebar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -9,6 +9,7 @@ import Education from './components/Education'
 import Contact from './components/Contact'
 import StatsForNerds from './components/StatsForNerds'
 import SnakeGame from './components/SnakeGame'
+import { pickActiveSection } from './lib/activeSection'
 
 const SECTIONS = ['about', 'experience', 'education', 'contact'] as const
 type SectionId = (typeof SECTIONS)[number]
@@ -16,28 +17,52 @@ type SectionId = (typeof SECTIONS)[number]
 export default function App() {
   const [activeSection, setActiveSection] = useState<SectionId>('about')
 
+  // While a sidebar click is scrolling, keep the clicked section highlighted.
+  const navScrolling = useRef(false)
+  const settleTimer = useRef<ReturnType<typeof setTimeout>>()
+
+  const settleSoon = () => {
+    clearTimeout(settleTimer.current)
+    settleTimer.current = setTimeout(() => { navScrolling.current = false }, 150)
+  }
+
   const handleNavClick = (section: string) => {
     const el = document.getElementById(section)
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    if (!el) return
+    navScrolling.current = true
+    settleSoon()
+    setActiveSection(section as SectionId)
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.id as SectionId
-            if (SECTIONS.includes(id)) setActiveSection(id)
-          }
-        })
-      },
-      { rootMargin: '-30% 0px -60% 0px', threshold: 0 }
-    )
-    SECTIONS.forEach((id) => {
-      const el = document.getElementById(id)
-      if (el) observer.observe(el)
-    })
-    return () => observer.disconnect()
+    const onScroll = () => {
+      if (navScrolling.current) {
+        settleSoon()
+        return
+      }
+      const positions = SECTIONS.flatMap((id) => {
+        const el = document.getElementById(id)
+        return el ? [{ id, top: el.getBoundingClientRect().top }] : []
+      })
+      const page = document.documentElement
+      const atPageBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= page.scrollHeight - 2
+      const next = pickActiveSection(positions, atPageBottom)
+      if (next) setActiveSection(next)
+    }
+    // Scrolling by hand takes over from a sidebar click.
+    const onManualScroll = () => { navScrolling.current = false }
+
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('wheel', onManualScroll, { passive: true })
+    window.addEventListener('touchmove', onManualScroll, { passive: true })
+    return () => {
+      clearTimeout(settleTimer.current)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('wheel', onManualScroll)
+      window.removeEventListener('touchmove', onManualScroll)
+    }
   }, [])
 
   return (
