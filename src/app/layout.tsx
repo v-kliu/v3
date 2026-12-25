@@ -37,7 +37,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: 'Victor Liu',
-  description: 'Victor Liu — CS @ University of Washington. Student, founder, and software engineer.',
+  description: 'swe @ google. cs + business alum @ uw. i like to build.',
   icons: { icon: '/favicon.ico' },
 }
 

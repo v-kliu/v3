@@ -16,12 +16,21 @@ interface ExperienceEntry {
 
 const jobEntries: ExperienceEntry[] = [
   {
+    id: 'google',
+    period: 'Dec 2026 - Present',
+    role: 'Software Engineer',
+    organization: 'Google',
+    location: 'San Francisco Bay Area',
+    description: "automate scanning alphabet for security vulnerabilities.",
+    logo: '/images/google.png',
+  },
+  {
     id: 'aws-fulltime',
-    period: 'Jul 2026 - Present',
+    period: 'Jul 2026 - Nov 2026',
     role: 'Software Development Engineer',
     organization: 'Amazon',
     location: 'Seattle, WA',
-    description: 'Full-time SDE working within AWS Identity & Access Management.',
+    description: 'worked on aws identity and access management.',
     logo: '/images/AWS.jpg',
   },
   {
@@ -30,7 +39,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Contracted Forward Deployed Engineer',
     organization: 'Harper',
     location: 'San Francisco, CA',
-    description: 'Architected a data migration service for marketing purposes. Full-time offer received.',
+    description: 'built a data migration service for their marketing. got the full-time offer.',
     logo: '/images/harperinsure_logo.jpg',
   },
   {
@@ -39,7 +48,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Software Development Engineer Intern',
     organization: 'Amazon',
     location: 'Seattle, WA',
-    description: 'Developed and deployed a large-scale data integrity system for AWS IAM to strengthen credential validation and global infrastructure security. Designed algorithms for daily credential analysis that detect anomalies and maintain consistent access integrity across regions.',
+    description: 'built a pipeline that checks aws credentials stay consistent across every region and flags anything weird. final banana count: 138.',
     logo: '/images/AWS.jpg',
   },
   {
@@ -48,7 +57,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Founder',
     organization: 'Soarin',
     location: 'Seattle, WA',
-    description: 'Founded Soarin, an EdTech platform that helps students transform their college applications into professional resumes and LinkedIn profiles. Endorsed by the UW and interviewed by Y Combinator.',
+    description: 'started an edtech platform that turns college applications into resumes and linkedin profiles. landed a y combinator interview on our first application.',
     logo: '/images/dubhacks_next_logo.png',
   },
   {
@@ -57,7 +66,7 @@ const jobEntries: ExperienceEntry[] = [
     role: 'Machine Learning Intern',
     organization: 'University of Nevada Reno',
     location: 'Reno, NV',
-    description: 'Collaborated with a professor to develop a program applying machine learning to solve puzzles from the Flow app. Focused on reinforcement learning techniques and pathfinding algorithms. Built in Python using PyGame.',
+    description: 'worked with a professor on a program that solves puzzles from the flow app with reinforcement learning and pathfinding. built in python with pygame.',
     logo: '/images/unr_logo.jpg',
   },
 ]
@@ -92,7 +101,7 @@ export default function Experience() {
           lineHeight: 1.2,
         }}
       >
-        Experience
+        experience
       </h2>
 
       <div>

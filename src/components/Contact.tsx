@@ -15,7 +15,7 @@ export default function Contact() {
           lineHeight: 1.2, 
         }}
       >
-        Contact
+        contact
       </h2>
 
       <p style={{ margin: 0, fontSize: '1rem', color: 'var(--text-muted)' }}>

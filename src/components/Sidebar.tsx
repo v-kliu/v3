@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Github, Linkedin, Mail, Download } from 'lucide-react'
+import { Github, Linkedin, Mail } from 'lucide-react'
 
 interface SidebarProps {
   activeSection: string
@@ -7,11 +7,10 @@ interface SidebarProps {
 }
 
 const navItems = [
-  { id: 'about', label: 'About' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'education', label: 'Education' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'about', label: 'about' },
+  { id: 'experience', label: 'experience' },
+  { id: 'education', label: 'education' },
+  { id: 'contact', label: 'contact' },
 ]
 
 export default function Sidebar({ activeSection, onNavClick }: SidebarProps) {
@@ -101,7 +100,7 @@ export default function Sidebar({ activeSection, onNavClick }: SidebarProps) {
       {/* Space below nav */}
       <div style={{ flex: 1 }} />
 
-      {/* Bottom: resume + socials */}
+      {/* Bottom: socials */}
       <div
         style={{
           paddingTop: '1.5rem',
@@ -113,29 +112,6 @@ export default function Sidebar({ activeSection, onNavClick }: SidebarProps) {
           gap: '0.85rem',
         }}
       >
-        <a
-          href="/files/vkliu_post_grad.pdf"
-          download
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '0.4rem',
-            fontSize: '0.75rem',
-            color: 'var(--accent)',
-            textDecoration: 'none',
-            fontFamily: 'SFMono-Regular, Consolas, "Liberation Mono", Menlo, Courier, monospace',
-            padding: '0.3rem 0.65rem',
-            border: '1px solid var(--accent)',
-            borderRadius: '3px',
-            opacity: 0.8,
-          }}
-          onMouseEnter={(e) => { e.currentTarget.style.opacity = '1' }}
-          onMouseLeave={(e) => { e.currentTarget.style.opacity = '0.8' }}
-        >
-          <Download size={11} />
-          Resume
-        </a>
-
         <div style={{ display: 'flex', gap: '0.4rem', alignItems: 'center', justifyContent: 'center' }}>
           <a href="https://github.com/v-kliu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
             style={{ color: 'var(--text-muted)', display: 'flex', alignItems: 'center', justifyContent: 'center', minWidth: '32px', minHeight: '32px' }}>
